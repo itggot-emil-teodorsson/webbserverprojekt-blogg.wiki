@@ -7,4 +7,4 @@ Jag har skissat upp ER-diagram, sekvensdiagram och skisser för de flesta delsid
 Det var lite krångligt att komma ihåg hur man gjorde ett ER-diagram, men när jag kom på det så gick det bra.
 
 ## Vad ska du göra nästa gång?
-Jag ska börja programmera.
+Jag ska börja programmera hemsidan.

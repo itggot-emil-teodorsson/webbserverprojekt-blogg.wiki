@@ -1,3 +1,15 @@
+# 21/02-19
+
+## Vad har du gjort?
+Jag har börjat att programmera. Jag gjorde layout-sidan och har börjat på startsidan.
+
+## Vilka problem stötte du på?
+Det var lite problem med att länka Css:n men det löste sig snabbt. Jag hade också problem med att göra så att en länk på en knapp sträckte sig över hela knappen och inte bara där texten fanns.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta med startsidan och göra inloggningssystemet.
+
+
 # 07/02-19
 
 ## Vad har du gjort?

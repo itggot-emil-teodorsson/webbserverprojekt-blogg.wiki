@@ -1,6 +1,6 @@
 # 28/02-19
 
-##Vad har du gjort?
+## Vad har du gjort?
 Jag hann inte med så mycket, eftersom Daniel Berg hade en presentation om gymnasieingenjörsutbildningen, men jag lyckades påbörja inloggningssystemet.
 
 ## Vilka problem stötte du på?

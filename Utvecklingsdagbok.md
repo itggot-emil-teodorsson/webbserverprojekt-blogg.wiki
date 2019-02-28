@@ -1,3 +1,15 @@
+# 28/02-19
+
+##Vad har du gjort?
+Jag hann inte med så mycket, eftersom Daniel Berg hade en presentation om gymnasieingenjörsutbildningen, men jag lyckades påbörja inloggningssystemet.
+
+## Vilka problem stötte du på?
+Idag så kan jag inte säga att jag stötte på några problem.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta med inloggningssystemet.
+
+
 # 21/02-19
 
 ## Vad har du gjort?

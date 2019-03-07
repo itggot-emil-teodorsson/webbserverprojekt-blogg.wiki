@@ -1,3 +1,15 @@
+# 07/03-19
+
+## Vad har du gjort?
+Jag har skapat inloggnings- och registreringssystemet.
+
+## Vilka problem stötte du på?
+Det var lite svårt att göra registreringsdelen av systemet eftersom jag inte har gjort det förut, men jag listade ut det till slut.
+
+## Vad ska du göra nästa gång?
+Jag ska börja med att försöka skapa ett felmeddelande ifall att någon försöker registera med samma användarnamn som någon annan, och sen tror jag att jag börjar på att skapa inläggssystemet.
+
+
 # 28/02-19
 
 ## Vad har du gjort?

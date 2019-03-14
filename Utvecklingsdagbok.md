@@ -1,13 +1,13 @@
 # 14/03-19
 
 ## Vad har du gjort?
-Jag förbättrade mitt inloggningssystem, implementerade Bcrypt och började med att försöka göra så att man kan göra olika saker beroende på om man är inloggad eller inte
+Jag förbättrade mitt inloggningssystem, implementerade Bcrypt och gjorde så att man bara kan komma in på profilsidan om man är inloggad. Började även på att försöka implementera profil-redigering
 
 ## Vilka problem stötte du på?
-Det var krångligt att felsöka mitt inloggningssystem och förbättra det, men det gick tillslut.
+Det var krångligt att felsöka mitt inloggningssystem och förbättra det, men det gick tillslut. Det var även svårt att komma på hur jag skulle göra så att man bara skulle kunna komma in på profilsidan om man var inloggad. Löste det med att jag skapade en variabel när man loggade in som tilldelades värdet på användarens ID. Sedan så jämför man det med alla ID:n i Users-databasen när man går in på profilsidan så att man ser att användaren verkligen existerar.
 
 ## Vad ska du göra nästa gång?
-Jag ska fortsätta med att göra så att man kan göra andra saker när man är inloggad.
+Jag ska fortsätta med att implementera profil-redigering.
 
 
 # 07/03-19

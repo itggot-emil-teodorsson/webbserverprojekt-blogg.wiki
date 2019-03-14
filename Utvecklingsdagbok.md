@@ -1,3 +1,15 @@
+# 14/03-19
+
+## Vad har du gjort?
+Jag förbättrade mitt inloggningssystem, implementerade Bcrypt och började med att försöka göra så att man kan göra olika saker beroende på om man är inloggad eller inte
+
+## Vilka problem stötte du på?
+Det var krångligt att felsöka mitt inloggningssystem och förbättra det, men det gick tillslut.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta med att göra så att man kan göra andra saker när man är inloggad.
+
+
 # 07/03-19
 
 ## Vad har du gjort?

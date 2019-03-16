@@ -1,3 +1,15 @@
+# 16/03-19
+
+## Vad har du gjort?
+Jag har gjort så att man kan skapa och redigera information om sig själv på profilsidan. Jag gjorde även så att man kan se sitt användarnamn uppe i vänstra hörnet på startsidan. Jag löste även ett till problem med mitt inloggningssystem där bara den som var senast registrerad, alltså den som låg längst ner i listan på databasen, kunde visa sin profillista p.g.a ett fel med en loop.
+
+## Vilka problem stötte du på?
+Jag stötte på en hel del problem när jag försökte göra så att man kunde redigera informationen på profilsidan. Bland annat så var det väldigt svårt att få koden rätt så att databasen uppdaterade texten om det redan fanns text på den användarens profil och inte lade till en ny rad i listan istället. Sedan så var det svårt att lista ut hur jag skulle få texten som fanns på databasen att komma upp på sidan. Det var också jättekrångligt att komma på ett bra sätt att göra så att sidan inte krashade om du var inloggad men aldrig hade skrivit något på din profil förut, eftersom koden som visade texten från databasen inte hade någon lösning om det inte fanns någon text att hämta.
+
+## Vad ska du göra nästa gång?
+Nästa gång så ska jag börja på att implementera inläggs-funktionen.
+
+
 # 14/03-19
 
 ## Vad har du gjort?

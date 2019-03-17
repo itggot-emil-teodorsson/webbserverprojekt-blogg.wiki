@@ -1,3 +1,15 @@
+# 17/03-19
+
+## Vad har du gjort?
+Jag har gjort så att man kan göra inlägg som syns på startsidan och som man kan se vem som har gjort det.
+
+## Vilka problem stötte du på?
+Det var inte så svårt att göra själva funktionen som lade in texten som man hade skrivit i inlägget, eftersom det i princip var samma kod som när man gjorde sin profilsida. Det var dock lite knepigt att göra så att man kunde se vem som hade gjort inlägget, eftersom jag behövde göra en inner-join, men det löste sig till slut. Det var också ganska svårt att lista ut hur jag skulle få alla inlägg att läggas upp på rad i en lista och inte huller om buller, men med lite css knep så gick det.
+
+## Vad ska du göra nästa gång?
+Det här var sista tillfället att arbeta med det här projektet.
+
+
 # 16/03-19
 
 ## Vad har du gjort?
